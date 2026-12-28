@@ -1,0 +1,32 @@
+/* Логотип фонда */
+
+.site-logo {
+    width: 55px;
+    height: 55px;
+
+    object-fit: contain;
+
+    background-color: white;
+    border-radius: 50%;
+
+    padding: 2px;
+
+    transition: transform 0.3s ease;
+}
+
+/* Эффект при наведении */
+
+.site-logo:hover {
+    transform: scale(1.08);
+}
+
+/* Размер логотипа на телефонах */
+
+@media (max-width: 576px) {
+
+    .site-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+}
