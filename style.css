@@ -30,3 +30,36 @@
     }
 
 }
+/* QR-код в подвале */
+.qr-section {
+    text-align: center;
+    padding: 35px 20px;
+    color: white;
+}
+
+.qr-section h5 {
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.qr-section p {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.qr-section img {
+    display: block;
+    width: 150px;
+    height: 150px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 8px;
+    background: white;
+    border-radius: 10px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.qr-section img:hover {
+    transform: scale(1.05);
+}
